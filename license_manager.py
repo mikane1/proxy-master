@@ -13,10 +13,10 @@ import platform
 class LicenseManager:
     def __init__(self):
         # Конфигурация Keygen.sh - ВАШИ ДАННЫЕ
-        self.ACCOUNT_ID = "8cf7d21b-e08f-48fa-8358-e0d4df8402a4"
-        self.PRODUCT_ID = "3e2e2453-3d0a-41f9-805c-e0c46f431a9e" 
-        self.API_TOKEN = "prod-3ff162f65dbdb46c46209c9a717a361d2da9c2f9bd3e3e1361874e99d86d7f23v3"
-        self.POLICY_ID = "940eea4c-956c-4b3c-a10c-81bda50f7f0c"
+        self.ACCOUNT_ID = "YOUR_ID"
+        self.PRODUCT_ID = "YOUR_ID" 
+        self.API_TOKEN = "YOUR_TOKEN"
+        self.POLICY_ID = "YOUR_ID"
         
         # Базовый URL согласно документации
         self.BASE_URL = f"https://api.keygen.sh/v1/accounts/{self.ACCOUNT_ID}"
