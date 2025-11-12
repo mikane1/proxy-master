@@ -1,0 +1,7 @@
+{
+    "theme": "dark",
+    "language": "ru",
+    "max_threads": 100,
+    "timeout": 5,
+    "auto_save": true
+}

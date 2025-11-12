@@ -1,0 +1,12 @@
+[
+    {"code": "US", "name": "United States"},
+    {"code": "RU", "name": "Russia"},
+    {"code": "DE", "name": "Germany"},
+    {"code": "FR", "name": "France"},
+    {"code": "GB", "name": "United Kingdom"},
+    {"code": "CA", "name": "Canada"},
+    {"code": "AU", "name": "Australia"},
+    {"code": "JP", "name": "Japan"},
+    {"code": "CN", "name": "China"},
+    {"code": "BR", "name": "Brazil"}
+]
